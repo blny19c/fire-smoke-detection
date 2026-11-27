@@ -1,0 +1,49 @@
+# 忽略数据集与训练产物（体积大，不进仓库）
+VOCdevkit/
+original_pics/
+aug_*/
+
+# 视频：输入与输出
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+
+# 模型权重与训练日志
+*.pth
+*.pt
+*.onnx
+yolov7-practice/logs/
+yolov7-practice/logs_exp_*/
+
+# 运行产物
+yolov7-practice/img_out/
+yolov7-practice/map_out/
+yolov7-practice/map_out_*/
+.preview_cache/
+exp_*/
+eval_*/
+
+# 标注列表（含本机绝对路径）
+yolov7-practice/2007_train.txt
+yolov7-practice/2007_val.txt
+
+# 字体：SimHei 为商业字体，请自行从系统字体目录复制
+*.ttf
+*.ttc
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# 临时与备份
+*.bak
+*.zip
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
